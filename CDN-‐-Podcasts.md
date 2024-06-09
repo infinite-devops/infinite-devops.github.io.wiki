@@ -8,4 +8,4 @@ Podcast #1
 
 Podcast #2
 
-![image](https://github.com/infinite-devops/infinite-devops.github.io/assets/3322836/ddff8877-4f10-4772-b19c-f39f00a45633)
+![image](https://github.com/infinite-devops/infinite-devops.github.io/assets/3322836/c5e89281-05b9-4f8a-886c-e72b0dcdb2dc)
