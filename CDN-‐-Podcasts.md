@@ -9,3 +9,8 @@ Podcast #1
 Podcast #2
 
 ![image](https://github.com/infinite-devops/infinite-devops.github.io/assets/3322836/c5e89281-05b9-4f8a-886c-e72b0dcdb2dc)
+
+Podcast #3
+
+![podcast_3](https://github.com/infinite-devops/infinite-devops.github.io/assets/31716953/ef433d12-fb90-43e2-9bef-58f66bf88372)
+
