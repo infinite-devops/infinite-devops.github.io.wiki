@@ -14,3 +14,7 @@ Podcast #3
 
 ![podcast_3](https://github.com/infinite-devops/infinite-devops.github.io/assets/31716953/ef433d12-fb90-43e2-9bef-58f66bf88372)
 
+Podcast #4
+
+![podcast_4](https://github.com/infinite-devops/infinite-devops.github.io/assets/31716953/40e0a315-67aa-4d23-a057-04d620678ab3)
+
