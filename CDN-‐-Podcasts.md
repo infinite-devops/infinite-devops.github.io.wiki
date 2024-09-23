@@ -2,6 +2,9 @@ The thumbnail image should have 400x400 and use special background color:
 
 ![image](https://github.com/infinite-devops/infinite-devops.github.io/assets/3322836/1164bae8-0e90-4a4b-8554-219b35c4bc55)
 
+![image](https://github.com/user-attachments/assets/10cd7753-5ee0-457a-807d-4a2cfcbdb207)
+
+
 Podcast #1
 
 ![image](https://github.com/infinite-devops/infinite-devops.github.io/assets/3322836/aab5447c-e744-4566-bbbb-9b2b88b212cb)
@@ -27,4 +30,9 @@ Podcast #5
 Podcast#7
 
 ![image](https://github.com/user-attachments/assets/6e2af6b6-bfcd-4b7d-a214-60522ce1ffae)
+
+Podcast #8: IA
+
+![image](https://github.com/user-attachments/assets/bd785e10-083e-4d9f-bdb9-a092c68029e0)
+
 
