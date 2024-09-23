@@ -23,3 +23,8 @@ Podcast #5
 
 ![image](https://github.com/user-attachments/assets/5ce0ef49-8ebb-4f41-8462-0ef3ddce75c8)
 
+
+Podcast#7
+
+![image](https://github.com/user-attachments/assets/6e2af6b6-bfcd-4b7d-a214-60522ce1ffae)
+
