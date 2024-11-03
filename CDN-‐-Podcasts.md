@@ -27,6 +27,7 @@ Podcast #5
 ![image](https://github.com/user-attachments/assets/5ce0ef49-8ebb-4f41-8462-0ef3ddce75c8)
 
 Podcast #6: Ambientes efímeros
+
 ![image](https://github.com/user-attachments/assets/d7b6cd76-9162-4fe3-a3e5-ea57f50dbf5c)
 
 Podcast#7
