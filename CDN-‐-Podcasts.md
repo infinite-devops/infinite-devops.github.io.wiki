@@ -38,4 +38,12 @@ Podcast #8: IA
 
 ![image](https://github.com/user-attachments/assets/bd785e10-083e-4d9f-bdb9-a092c68029e0)
 
+Podcast  #9 : .env
+
+![image](https://github.com/user-attachments/assets/032d3b0d-62da-4429-80a2-fa747b558cad)
+
+Podcast #10
+
+![image](https://github.com/user-attachments/assets/1d5abd4e-9fd2-402f-a6c3-3ba440db78e1)
+
 
