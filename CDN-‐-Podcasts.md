@@ -46,4 +46,8 @@ Podcast #10
 
 ![image](https://github.com/user-attachments/assets/1d5abd4e-9fd2-402f-a6c3-3ba440db78e1)
 
+Podcast #11
+
+![image](https://github.com/user-attachments/assets/bdc701a1-e1a3-43b7-bc37-3311ac6ea8c0)
+
 
