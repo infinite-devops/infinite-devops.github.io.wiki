@@ -50,4 +50,7 @@ Podcast #11
 
 ![image](https://github.com/user-attachments/assets/bdc701a1-e1a3-43b7-bc37-3311ac6ea8c0)
 
+Podcast #12 : Deepseek with devops
+
+![image](https://github.com/user-attachments/assets/8c1ee4f1-5fa3-4af0-8141-12f9acedfe9d)
 
