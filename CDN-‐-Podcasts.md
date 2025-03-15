@@ -54,3 +54,10 @@ Podcast #12 : Deepseek with devops
 
 ![image](https://github.com/user-attachments/assets/8c1ee4f1-5fa3-4af0-8141-12f9acedfe9d)
 
+Podcast #13 : DevOps Skills
+
+![image](https://github.com/user-attachments/assets/6529a3fe-e828-4437-9ae6-026ad42b0818)
+
+
+
+
