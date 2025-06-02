@@ -6,3 +6,4 @@
 
 ![home_2](https://github.com/infinite-devops/infinite-devops.github.io/assets/3322836/684c72da-59fe-48d2-80c4-978728f5812f)
 
+![image](https://github.com/user-attachments/assets/a401f867-777a-4b5b-a0e1-9272dde8c001)
