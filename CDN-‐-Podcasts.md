@@ -58,6 +58,9 @@ Podcast #13 : DevOps Skills
 
 ![image](https://github.com/user-attachments/assets/6529a3fe-e828-4437-9ae6-026ad42b0818)
 
+Podcast #14  Configuración de acceso a repositorio de librerias privadas
+
+![image](https://github.com/user-attachments/assets/80517d11-7d52-4214-b2e1-259c2bbc863b)
 
 
 
